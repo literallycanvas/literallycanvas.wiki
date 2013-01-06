@@ -58,13 +58,13 @@ Returns a new HTML5 canvas element with all visible layers rendered to it. If ba
 Adds a listener for a given event.
 
 ### List of Events
-layerAdded
-layerRemoved
-toolChanged
-colorChanged
-zoom
-pan
-repaint
+layerAdded  
+layerRemoved  
+toolChanged  
+colorChanged  
+zoom  
+pan  
+repaint  
 
 ## Sampling
 
