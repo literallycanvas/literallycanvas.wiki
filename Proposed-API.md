@@ -8,7 +8,7 @@ Adds a new layer to the canvas at the specified index. If no index is provided, 
 ### layers.remove(layer)
 Removes the given layer from the canvas.
 
-### layers.removeAt(index)
+### layers.remove(index)
 Removes the layer at the given index from the canvas. This is equivalent to `removeLayer(getLayer(index))`
 
 ### layers.get(index)
