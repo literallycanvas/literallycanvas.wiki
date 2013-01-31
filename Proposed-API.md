@@ -57,7 +57,7 @@ Returns a new HTML5 canvas element with all visible layers rendered to it. If a 
 
 ## Events
 
-### on(name, fn);
+### on(name, fn)
 Adds a listener for a given event.
 
 ### List of Events
