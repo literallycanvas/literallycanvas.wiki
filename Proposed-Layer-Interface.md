@@ -1,4 +1,4 @@
-This document describes the proposed interface for a Layer object.
+This document describes the proposed interface for a Layer object. By convention, any method that doesn't have an explicit return value should return the layer object for chaining.
 
 ## Properties
 
