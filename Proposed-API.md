@@ -44,7 +44,7 @@ Translates the canvas the given x and y amount.
 Executes the given function after translating the given context based on the position and zoom level of the canvas. After executing the function, the context is restored to its original state.
 
 ## Repaint
-### repaint(dirty = true, drawBackground = false)
+### repaint(dirty = true)
 Repaints the canvas. If dirty is false, we will attempt to use a cached bitmap. If drawBackground is true, the background will be rendered a solid color. Otherwise the background will be transparent.
 
 ### update(shape)
