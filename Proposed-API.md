@@ -40,8 +40,8 @@ Changes the zoom level of the canvas to the given level.
 ### pan(x, y)
 Translates the canvas the given x and y amount.
 
-### transformed(fn, ctx)
-Executes the given function after translating the given context based on the position and zoom level of the canvas. After executing the function, the context is restored to its original state.
+### transformed(fn)
+Returns a function which takes a graphics context as an argument. The returned function translates the graphics context based on the state of the canvas, calls fn(context), then restores the graphics context to its original state.
 
 ## Repaint
 ### repaint(cached = true)
