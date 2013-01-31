@@ -61,10 +61,12 @@ Returns a new HTML5 canvas element with all visible layers rendered to it. If a 
 Adds a listener for a given event.
 
 ### List of Events
-layerAdded  
-layerRemoved  
-toolChanged  
-colorChanged  
+layer:add  
+layer:remove  
+layer:scale  
+layer:translate  
+set:tool  
+set:color  
 zoom  
 pan  
 repaint  
