@@ -37,8 +37,8 @@ Sets the value for the color with the given name.
 ### zoom(level)
 Changes the zoom level of the canvas to the given level.
 
-### pan(x, y)
-Translates the canvas the given x and y amount.
+### pan(dx, dy)
+Translates the canvas the given dx and dy amount.
 
 ### transformed(fn)
 Returns a function which takes a graphics context as an argument. The returned function translates the graphics context based on the state of the canvas, calls fn(context), then restores the graphics context to its original state.
