@@ -2,17 +2,20 @@ This document describes the proposed public API for LiterallyCanvas Core.
 
 ## Layers
 
-### addLayer(layer, [index])
+### layers.add(layer, [index])
 Adds a new layer to the canvas at the specified index. If no index is provided, the layer is added on top of all existing layers.
 
-### removeLayer(layer)
+### layers.remove(layer)
 Removes the given layer from the canvas.
 
-### removeLayerAt(index)
+### layers.removeAt(index)
 Removes the layer at the given index from the canvas. This is equivalent to `removeLayer(getLayer(index))`
 
-###getLayer(index)
+### layers.get(index)
 Returns the layer at the given index.
+
+### layers.each(fn)
+Applies the given function across all layers.
 
 ## Tools
 
