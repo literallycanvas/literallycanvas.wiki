@@ -1,4 +1,4 @@
-This document describes the proposed public API for LiterallyCanvas Core.
+This document describes the proposed public API for LiterallyCanvas Core. By convention, any method that doesn't have an explicit return value should return the canvas object for chaining.
 
 ## Layers
 
