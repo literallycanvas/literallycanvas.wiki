@@ -49,8 +49,8 @@ Repaints the canvas using a cached bitmap, then draws the given shape on top.
 
 ## Export
 
-### export(background = false, [region])
-Returns a new HTML5 canvas element with all visible layers rendered to it. If background is true, the background will be rendered. If a region is specified, the canvas returned will contain only that region. If a region is not specified, everything will be rendered.
+### export([region])
+Returns a new HTML5 canvas element with all visible layers rendered to it. If a region is specified, the canvas returned will contain only that region. If a region is not specified, everything will be rendered.
 
 ## Events
 
