@@ -27,11 +27,14 @@ Sets the tool to be used by the canvas.
 
 ## Colors
 
-### getColor(name)
+### color(name)
 Returns the color with the given name. By convention, LiterallyCanvas uses 'primary' and 'secondary' for border and fill respectively.
 
-### setColor(name, value)
+### color(name, value)
 Sets the value for the color with the given name.
+
+### color(x, y)
+Returns the color at the given x and y coordinate in global space.
 
 ## Transformation
 ### zoom(level)
@@ -70,11 +73,6 @@ set:color
 zoom  
 pan  
 repaint  
-
-## Sampling
-
-### getColor(x, y)
-Returns the color at the given x and y coordinate in global space.
 
 ## Undo Stack
 
