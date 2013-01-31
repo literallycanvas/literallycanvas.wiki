@@ -19,10 +19,10 @@ Applies the given function across all layers.
 
 ## Tools
 
-### getTool()
+### tool()
 Returns the tool currently being used for the canvas.
 
-### setTool(tool)
+### tool(tool)
 Sets the tool to be used by the canvas.
 
 ## Colors
