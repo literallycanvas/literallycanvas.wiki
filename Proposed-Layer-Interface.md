@@ -10,3 +10,9 @@ Translates the layer by the given dx and dy.
 
 ### draw(ctx, cached=true)
 Draws the layer to the given graphics context. All necessary transformations are already performed, so drawing can be performed in global space. If cached is true, a cached bitmap may be used.
+
+### stroke(seyle)
+Sets the stroke style for the layer.
+
+### fill(style)
+Sets the fill style for the layer.
