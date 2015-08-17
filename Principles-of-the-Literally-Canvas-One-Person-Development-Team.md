@@ -1,6 +1,6 @@
 This project has two interesting traits:
 
-1. It has one primary contributor who derives no benefit from its success and has little time.
+1. It has one primary contributor who derives no benefit from its success and has little time, but for some reason keeps working on it.
 2. Its users do not understand JavaScript development or web browsers very well.
 
 With these traits in mind, here are the general principles of the project.
